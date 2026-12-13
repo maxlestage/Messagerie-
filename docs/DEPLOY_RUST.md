@@ -94,9 +94,9 @@ Brocolis 🥦 (Vitesse + Memoire + Active) à l'écoute sur le port …
 ```
 
 ```bash
-curl https://brocolis-serveur.herokuapp.com/health    # -> ok
-curl https://brocolis-serveur.herokuapp.com/stats     # totaux publics (JSON)
-open https://brocolis-serveur.herokuapp.com/          # le site → /fr/, /en/ ou /es/
+curl https://brocolis-serveur.onrender.com/health    # -> ok
+curl https://brocolis-serveur.onrender.com/stats     # totaux publics (JSON)
+open https://brocolis-serveur.onrender.com/          # le site → /fr/, /en/ ou /es/
 ```
 
 ## 5. Les apps

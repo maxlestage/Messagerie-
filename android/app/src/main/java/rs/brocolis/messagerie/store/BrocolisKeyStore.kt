@@ -30,7 +30,7 @@ object BrocolisKeyStore {
 
     const val APP_GROUP = "group.rs.brocolis.messagerie"
     /** URL du serveur de rendez-vous / messagerie (instance Heroku du projet). */
-    const val SERVER_URL = "https://brocolis-serveur-839b43057467.herokuapp.com"
+    const val SERVER_URL = "https://brocolis-serveur.onrender.com"
 
     private const val KEYS_NAME = "keys_json"
     private const val SELECTED_ID = "selected_key_id"

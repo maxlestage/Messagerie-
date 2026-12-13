@@ -495,7 +495,7 @@ enum BrocolisKeyStore {
     // MARK: Appairage automatique (X25519)
 
     /// URL du serveur de rendez-vous, en dur : l'instance Heroku du projet.
-    static let serverURL = "https://brocolis-serveur-839b43057467.herokuapp.com"
+    static let serverURL = "https://brocolis-serveur.onrender.com"
 
     /// Clé privée X25519 de l'appareil : un secret, donc au Trousseau.
     static var privateKeyBase64: String? {

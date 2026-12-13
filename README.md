@@ -17,7 +17,7 @@ de messagerie existante** (WhatsApp, iMessage, Messenger, Notes…) via une
 > le serveur de rendez-vous lui-même** (SEO complet), et les parties vivantes —
 > démo de chiffrement, salon en direct, état du serveur, film de grains WebGL,
 > pluie de chiffré… — sont compilées en WebAssembly :
-> <https://brocolis-serveur-839b43057467.herokuapp.com/>. Une seule app Heroku
+> <https://brocolis-serveur.onrender.com/>. Une seule app Heroku
 > sert l'API d'appairage **et** la vitrine.
 >
 > Elle est reconstruite à chaque déploiement Heroku (`Dockerfile`) ; la CI
